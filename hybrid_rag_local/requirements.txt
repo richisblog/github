@@ -1,0 +1,8 @@
+faiss-cpu
+chromadb
+fastapi
+uvicorn
+networkx
+sqlite3
+python-dotenv
+pyyaml
